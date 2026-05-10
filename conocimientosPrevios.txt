@@ -5,3 +5,4 @@ Wordpress - Elementor
 Figma
 Hubspot
 React, VueJS, AstroJS
+MySql

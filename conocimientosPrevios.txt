@@ -3,3 +3,4 @@ Javascript
 PHP
 Wordpress - Elementor
 Figma
+Hubspot
